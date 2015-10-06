@@ -7,3 +7,4 @@ Welcome to the recycler_tokopedia wiki!
 * 4. implement endless scrolling
 * 5. quickreturn 
 * 6. searchview material.
+* 7. support api 17 or newer.
