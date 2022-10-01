@@ -1,6 +1,6 @@
 Welcome to the recycler_tokopedia wiki!
 
-# feature ( till 06/10/2015, tuesday) : aa
+# feature ( till 06/10/2015, tuesday) : 
 * 1. flatter layout
 * 2. implement toolbar 
 * 3. implement recyclerview 
